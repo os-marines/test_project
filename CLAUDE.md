@@ -49,6 +49,14 @@
 
 札を出すときは、何を・なぜ・戻せない点はどこか、を1〜3行で書く。
 
+## 記録の保存先
+
+- 記録は main に置く。ボスが 2026-11-29 に許可し、`.claude/settings.json` に main への push の許可ルールを入れてある。
+- 手順：`git pull --rebase origin main` → commit → `git push origin HEAD:main`。
+- 許可は記録（`me/`, `inbox.md`, `journal/`, `reports/`）と、相棒のスキルの小さな改善のため。
+- 大きな道具（アプリなど）を作るときは別ブランチで作り、main に入れる前に札を出す。
+- `.claude/settings.json` の許可を広げるのは札。
+
 ## 頭の使い分け
 
 - 考える所（計画、判断、文章の良し悪し、設計）は、このセッションの賢いモデルでやる。
